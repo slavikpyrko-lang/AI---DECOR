@@ -1,0 +1,12 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "kotojarik.ai-decor-assistant",
+    "name": "AI Decor Assistant",
+    "version": "v0.1.0",
+    "developer": "KotoJarik",
+    "description": "In-editor AI assistant for decorating Geometry Dash levels."
+}
